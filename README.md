@@ -27,7 +27,7 @@ Write-up: [Why AI detectors disagree](https://endschool.today/ai-detectors-disag
 
 ## Source and license
 
-Scores come from the [AI Humanizer Benchmark](https://github.com/AIHumanizerBenchmark/AIHumanizerBenchmark), December 2026 cycle (33 texts x 10 humanizers x 7 detectors), licensed CC BY 4.0. This derived dataset is also CC BY 4.0. The 0.5 cutoff and the analysis are ours.
+Scores come from the [AI Humanizer Benchmark](https://github.com/AIHumanizerBenchmark/AIHumanizerBenchmark), December 2026 cycle (33 texts x 10 humanizers x 7 detectors), licensed CC BY 4.0. The benchmark is run by the people who build UndetectedGPT, one of the 10 humanizers. This derived dataset is also CC BY 4.0. The 0.5 cutoff and the analysis are ours.
 
 ## Limits
 
